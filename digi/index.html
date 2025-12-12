@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entreprise de Digitalisation</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Inter, sans-serif;
+            background-color: #f5f5f5;
+            color: #222;
+        }
+
+        header {
+            background: #0b1d3a;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 48px;
+            margin: 0 0 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.8;
+        }
+
+        .btn-primary {
+            margin-top: 20px;
+            background: #ffcc00;
+            color: #0b1d3a;
+            padding: 15px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #0b1d3a;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #0b1d3a;
+        }
+
+        footer {
+            background: #0b1d3a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .contact-box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: auto;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 14px;
+            background: #ffcc00;
+            color: #0b1d3a;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <header>
+        <h1>Solutions Digitales Innovantes</h1>
+        <p>Produits digitaux, Audiovisuel, Développement Web & App, Maintenance Informatique et Électronique.</p>
+        <a href="#services" class="btn-primary">Découvrir nos services</a>
+    </header>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+        <h2>Nos Services</h2>
+
+        <div class="services">
+
+            <div class="card">
+                <h3>Audiovisuel</h3>
+                <p>Production vidéo, motion design, captation d’événements, montages professionnels, et création de contenus digitaux.</p>
+            </div>
+
+            <div class="card">
+                <h3>Développement Web & Applications</h3>
+                <p>Sites vitrines, e-commerce, plateformes métiers, applications mobiles Android/iOS et solutions logicielles sur mesure.</p>
+            </div>
+
+            <div class="card">
+                <h3>Maintenance Informatique & Électronique</h3>
+                <p>Diagnostic, installation, optimisation, réparation des équipements informatiques et électroniques.</p>
+            </div>
+
+            <div class="card">
+                <h3>Produits Digitaux</h3>
+                <p>Outils SaaS, templates, ressources numériques, solutions automatisées et produits digitaux prêts à l’emploi.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+        <h2>Contactez-nous</h2>
+        <div class="contact-box">
+            <form>
+                <label>Nom</label>
+                <input type="text" placeholder="Votre nom">
+                
+                <label>Email</label>
+                <input type="email" placeholder="Votre email">
+
+                <label>Message</label>
+                <textarea rows="5" placeholder="Décrivez votre besoin"></textarea>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Votre Entreprise Digitale – Tous droits réservés.
+    </footer>
+
+</body>
+</html>

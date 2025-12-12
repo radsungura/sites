@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMS Digital – Solutions Digitales & Audiovisuel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER + NAVBAR -->
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">DMS Digital</div>
+
+            <nav class="menu">
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projets">Projets</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="#contact" class="btn-primary">Demander un devis</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Des Solutions Digitales Pour Transformer Votre Entreprise</h1>
+                <p>Nous créons des produits digitaux innovants : audiovisuel, développement web & mobile, maintenance informatique et électronique.</p>
+                <a href="#services" class="btn-primary">Découvrir Nos Services</a>
+            </div>
+
+            <div class="hero-img">
+                <img src="https://via.placeholder.com/500x400" alt="Digitalisation">
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Nos Services Digitaux</h2>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <img src="https://via.placeholder.com/350x250" alt="">
+                    <h3>Audiovisuel</h3>
+                    <p>Production vidéo, motion design, photographe professionnelle et montage audiovisuel moderne.</p>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://via.placeholder.com/350x250" alt="">
+                    <h3>Développement App & Web</h3>
+                    <p>Création d’applications mobiles, sites web professionnels et plateformes sur mesure.</p>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://via.placeholder.com/350x250" alt="">
+                    <h3>Maintenance Informatique</h3>
+                    <p>Installation, configuration, réparation PC & réseaux, assistance IT pour entreprises.</p>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://via.placeholder.com/350x250" alt="">
+                    <h3>Maintenance Électronique</h3>
+                    <p>Diagnostic, réparation et optimisation d’équipements électroniques professionnels.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <div class="container about-content">
+
+            <div class="about-img">
+                <img src="https://via.placeholder.com/450x350" alt="">
+            </div>
+
+            <div class="about-text">
+                <h2>À propos de DMS Digital</h2>
+                <p>Nous sommes une entreprise spécialisée dans la digitalisation et la création de solutions technologiques modernes. Avec plus de 5 ans d'expérience, nous accompagnons nos clients dans la transformation numérique de leurs activités.</p>
+
+                <div class="stats">
+                    <div>
+                        <h3>150+</h3>
+                        <p>Projets réalisés</p>
+                    </div>
+                    <div>
+                        <h3>50+</h3>
+                        <p>Clients satisfaits</p>
+                    </div>
+                    <div>
+                        <h3>5+</h3>
+                        <p>Années d'expérience</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets" class="projects">
+        <div class="container">
+            <h2 class="section-title">Nos Réalisations</h2>
+
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/350x250">
+                    <h4>Application Mobile Sur Mesure</h4>
+                </div>
+
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/350x250">
+                    <h4>Production Audiovisuelle</h4>
+                </div>
+
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/350x250">
+                    <h4>Plateforme Web Professionnelle</h4>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <div class="container contact-content">
+
+            <h2>Contactez-Nous</h2>
+            <p>Parlez-nous de votre projet, notre équipe vous répond rapidement.</p>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Votre nom">
+                <input type="email" placeholder="Votre email">
+                <textarea placeholder="Votre message"></textarea>
+                <button class="btn-primary">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 DMS Digital – Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
